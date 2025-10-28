@@ -1,0 +1,122 @@
+<header>
+	<div class="container header-center">
+		<h1 class="site-name">Arpita Biswal</h1>
+		<nav class="header-nav" aria-label="Main navigation">
+			<a href="#about">About</a>
+			<a href="#projects">Projects</a>
+			<a href="#education">Education</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</div>
+</header>
+
+<main id="top">
+	<div class="container">
+
+		<!-- ABOUT -->
+		<section id="about" class="about" aria-labelledby="about-heading">
+			<h2 id="about-heading">About</h2>
+			<div class="hero">
+				<div class="hero-left">
+					<p class="lead">Experienced software developer with a passion for building web applications
+					Over 6.8 years of experience in designing, developing, and maintaining robust applications. Expert in microservices, Java (17/8/7), Spring, CI/CD, and databases. Skilled in health monitoring, distributed tracing, and observability. Adept at managing complex projects and automating processes for scalability.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- PROJECTS -->
+		<section id="projects" class="projects" aria-labelledby="projects-heading">
+			<h2 id="projects-heading">Projects</h2>
+			<div class="project-grid">
+				<article class="project-block">
+					<h3>INFOSYS — UBS (Banking)</h3>
+					<ul>
+						<li>Devloped/enhanced features for a trade settlement booking system(10000+ daily transactions)</li>
+						<li>Automated jobs using Autosys and CI/CD pipelines like Teamcity,Gitlab and Spring Batch.</li>
+						<li>Implemented health monitoring tools for production observability and incident response</li>
+						<li>Designed bash scripts and PL/SQL procedures to streamline deployment and data workflows</li>
+						<li>Integrated message-driven microservices with RabbitMQ for inter application communication.</li>
+						<li>Migrated core modules from monolith to microservice architecture(Java 8,Springboot)</li>
+					</ul>
+					<p class="impact">Impact : Reduced trade booking processing time by 25%
+Achieved near-zero downtime deployment through automation and monitoring enhancements</p>
+				</article>
+
+				<article class="project-block">
+					<h3>XORIANT — GetInsured (Insurance)</h3>
+					<ul>
+						<li>Migrated monolithic applications to microservices architecture using springboot and java 17</li>
+						<li>Converted SOAP webservices to REST APIs improving performance and reducing latency by 30%</li>
+						<li>Implemented JUnit test automation and Postman test collections increasing test efficiency</li>
+						<li>Built spring batch jobs and generated reporting dashboards using Python scripts</li>
+						<li>Developed mock response services for end to end system integration testing</li>
+						<li>Managed documentation and testing using swagger and confluence ensuring full project traceability.</li>
+					</ul>
+					<p class="impact">Impact: Improved application scalability and reduced deployment time by 40%
+Enhanced API reliability through structured microservice modularization</p>
+				</article>
+
+				<article class="project-block">
+					<h3>ALTIMETRIK — Citibank (Banking)</h3>
+					<ul>
+						<li>Contributed to the rapid development of a testing automation tool FAST framework, enhancing testing</li>
+<li>Worked with AI tools like Friday.ai, Delphyne, and GitHub Copilot to generate prompts and enhance productivity.
+<li>Developed end to end features while handling both frontend and backend code</li>
+<li>Worked in an Agile environment,collaborating with cross-functional teams to deliver sprint goals and ensure timely releases.</li>
+<li>Optimized backend queries and frontend rendering, reducing page load times by 40%.</li>
+					</ul>
+					<p class="impact">Impact: Boosted development efficiency by leveraging AI tools like Friday.ai, Delphyne, and GitHub Copilot
+Reduced manual effort and increased test coverage with automated testing integration
+Improved code quality and consistency through prompt-driven AI-assisted coding</p>
+				</article>
+			</div>
+		</section>
+
+		<!-- EDUCATION -->
+		<section id="education" class="education" aria-labelledby="education-heading">
+			<h2 id="education-heading">Education</h2>
+			<div class="education-grid">
+				<article class="education-item">
+					<h3>Bachelor of Technology (IT)</h3>
+					<p class="school">IIIT Bhubaneswar, Odisha — 2015–2019</p>
+				</article>
+
+				<article class="education-item">
+					<h3>Higher Secondary Education (CBSE)</h3>
+					<p class="school">Delhi Public School, Bokaro Steel City</p>
+				</article>
+
+				<article class="education-item">
+					<h3>Secondary Education (CBSE)</h3>
+					<p class="school">Delhi Public School, Bokaro Steel City</p>
+				</article>
+			</div>
+		</section>
+
+
+		<!-- CONTACT -->
+		<section id="contact" class="contact" aria-labelledby="contact-heading">
+			<h2 id="contact-heading">Contact</h2>
+			<form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" class="contact-form" novalidate>
+				<div class="form-row">
+					<input name="name" ngModel placeholder="Your name" required aria-label="Name" />
+					<input name="email" ngModel type="email" placeholder="you@example.com" required aria-label="Email" />
+				</div>
+				<textarea name="message" ngModel placeholder="How can I help?" aria-label="Message"></textarea>
+				<button type="submit" class="btn">Send message</button>
+
+				<div *ngIf="message" class="success" aria-live="polite">{{ message }}</div>
+			</form>
+		</section>
+
+	</div>
+</main>
+
+<a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+
+<footer>
+	<div class="container">
+		<p class="muted">&copy; 2025 Arpita Biswal</p>
+	</div>
+</footer>
+
